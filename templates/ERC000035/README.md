@@ -1,6 +1,6 @@
 # ERC000035: ENA Crop Plant sample enhanced annotation checklist
 
-The ENA Crop sample enhanced checklist has been developed in collaboration with a number of EMBL-EBI teams to capture enriched annotation of published crop plant samples that lack sufficient reported metadata and are typically associated with systematic transcriptomic realignment-based analyses.
+Minimum information about crop plant samples. The ENA Crop sample enhanced checklist has been developed in collaboration with a number of EMBL-EBI teams to capture enriched annotation of published crop plant samples that lack sufficient reported metadata and are typically associated with systematic transcriptomic realignment-based analyses. It covers experimental design and treatment, alongside environmental conditions. It is based on Genomics Standards Consortium MIxS. 
 
 ## Study
 

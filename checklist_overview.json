@@ -1,7 +1,7 @@
 [
     {
         "accession": "ERC000011",
-        "description": "Minimum information required for the sample",
+        "description": "Minimum required metadata information for ENA samples. It is recommended wherever possible to use a domain specific checklist, rather than this one.",
         "name": "ENA default sample checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -9,7 +9,7 @@
     },
     {
         "accession": "ERC000012",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS air checklist is a collection of terms appropriate when collecting and sequencing samples obtained from a gaseous environment. It covers environmental conditions, alongside sequencing and laboratory methods.",
         "name": "GSC MIxS air",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -17,7 +17,7 @@
     },
     {
         "accession": "ERC000013",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS host associated checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a non-human host, to examine the host-associated microbiome or genome. It covers host biology and health, alongside environmental conditions.",
         "name": "GSC MIxS host associated",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -25,7 +25,7 @@
     },
     {
         "accession": "ERC000014",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS human associated checklist is a collection of terms appropriate when collecting samples and sequencing samples, obtained from a person to examine their human-associated microbiome or genome, that does not have a specific extension (e.g., skin, gut, vaginal). It covers host biology and health, alongside sampling context.",
         "name": "GSC MIxS human associated",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -33,7 +33,7 @@
     },
     {
         "accession": "ERC000015",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS human gut package checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a person to examine their gut-associated microbiome. It covers host biology and health, alongside environmental conditions.",
         "name": "GSC MIxS human gut",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -41,7 +41,7 @@
     },
     {
         "accession": "ERC000016",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS human oral checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a person, to examine their oral-associated microbiome. It covers host biology and health, alongside environmental conditions.",
         "name": "GSC MIxS human oral",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -49,7 +49,7 @@
     },
     {
         "accession": "ERC000017",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS human skin checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a person, to examine their skin-associated microbiome. It covers host biology and health, alongside environmental conditions.",
         "name": "GSC MIxS human skin",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -57,7 +57,7 @@
     },
     {
         "accession": "ERC000018",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS human vaginal checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a person, to examine their vaginal-associated microbiome. It covers host biology and health, alongside experimental design and treatment.",
         "name": "GSC MIxS human vaginal",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -65,7 +65,7 @@
     },
     {
         "accession": "ERC000019",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS microbial mat biolfilm checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from biofilm environments including microbial mats. It covers environmental conditions, alongside sequencing and laboratory methods.",
         "name": "GSC MIxS microbial mat biolfilm",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -73,7 +73,7 @@
     },
     {
         "accession": "ERC000020",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS plant associated checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a plant, to examine its plant-associated microbiome. It covers cultivation and growth conditions, alongside host biology and health.",
         "name": "GSC MIxS plant associated",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -81,7 +81,7 @@
     },
     {
         "accession": "ERC000021",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS sediment package extension checlist collection of terms appropriate when collecting samples and sequencing samples obtained from the sedimentary area of aquatic environments. It covers environmental conditions, alongside sampling context.",
         "name": "GSC MIxS sediment",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -89,7 +89,7 @@
     },
     {
         "accession": "ERC000022",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS soil checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from the uppermost layer of Earth's crust, contributed by the Terragenome Consortium. It covers soil and land context, alongside environmental conditions.",
         "name": "GSC MIxS soil",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -97,7 +97,7 @@
     },
     {
         "accession": "ERC000023",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS wastewater sludge package checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from any solid, semisolid or liquid waste. It covers experimental design and treatment, alongside environmental conditions.",
         "name": "GSC MIxS wastewater sludge",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -105,7 +105,7 @@
     },
     {
         "accession": "ERC000024",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS water checklist is a collection of terms appropriate when collecting samples and sequencing water samples obtained from any aquatic environment. It covers environmental conditions, alongside sampling context.",
         "name": "GSC MIxS water",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -113,7 +113,7 @@
     },
     {
         "accession": "ERC000025",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS miscellaneous natural or artificial envid collection of generic terms appropriate when collecting and sequencing samples obtained from environments, where there is no specific extension already available. It covers environmental conditions, alongside sequencing and laboratory methods.",
         "name": "GSC MIxS miscellaneous natural or artificial environment",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -137,7 +137,7 @@
     },
     {
         "accession": "ERC000028",
-        "description": "Minimum information required for a prokaryotic pathogen sample",
+        "description": "Minimum information required for a prokaryotic pathogen sample. It covers specimen provenance and identification, alongside host biology and health.",
         "name": "ENA prokaryotic pathogen minimal sample checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -145,7 +145,7 @@
     },
     {
         "accession": "ERC000029",
-        "description": "Minimum Data for Matching (MDM). A checklist for reporting metadata of pathogen samples for the Global Microbial Identifier (GMI) reporting system. More about GMI can be found here http://www.g-m-i.org/",
+        "description": "Minimum Data for Matching (MDM). A checklist for reporting metadata of pathogen samples for the Global Microbial Identifier (GMI) reporting system. It covers host biology and health, alongside specimen provenance and identification. More about GMI can be found here http://www.g-m-i.org/",
         "name": "ENA Global Microbial Identifier reporting standard checklist GMI_MDM:1.1",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -153,7 +153,7 @@
     },
     {
         "accession": "ERC000030",
-        "description": "Minimum information about a Tara Oceans sample. A checklist for reporting metadata of oceanic plankton samples associated with genomics data from the Tara Oceans Expedition.",
+        "description": "Minimum information about a Tara Oceans sample. A checklist for reporting metadata of oceanic plankton samples associated with genomics data from the Tara Oceans Expedition. It covers environmental conditions, alongside sampling context.",
         "name": "ENA Tara Oceans",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -161,7 +161,7 @@
     },
     {
         "accession": "ERC000031",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS built environment checlist characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected. It captures experimental context and treatment, supporting comparisons between biological conditions and study groups. This contextual information supports interpretation and comparison of the associated biological samples and molecular data.",
         "name": "GSC MIxS built environment",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -193,7 +193,7 @@
     },
     {
         "accession": "ERC000035",
-        "description": "The ENA Crop sample enhanced checklist has been developed in collaboration with a number of EMBL-EBI teams to capture enriched annotation of published crop plant samples that lack sufficient reported metadata and are typically associated with systematic transcriptomic realignment-based analyses.",
+        "description": "Minimum information about crop plant samples. The ENA Crop sample enhanced checklist has been developed in collaboration with a number of EMBL-EBI teams to capture enriched annotation of published crop plant samples that lack sufficient reported metadata and are typically associated with systematic transcriptomic realignment-based analyses. It covers experimental design and treatment, alongside environmental conditions. It is based on Genomics Standards Consortium MIxS. ",
         "name": "ENA Crop Plant sample enhanced annotation checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -209,7 +209,7 @@
     },
     {
         "accession": "ERC000037",
-        "description": "ENA implementation of plant specimen contextual information associated with molecular data. The checklist has been developed in collaboration with the NCBI-GenBank and iPlant data resources under the umbrella of the Genomic Standards Consortium.",
+        "description": "Minimum information about plant specimens. A checklist for reporting plant specimen contextual information associated with molecular data, including plant biology and health, environmental and growth conditions. The checklist has been developed in collaboration with the NCBI-GenBank and iPlant data resources using Genomic Standards Consortium MIxS terms where relevant.",
         "name": "ENA Plant Sample Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -217,7 +217,7 @@
     },
     {
         "accession": "ERC000038",
-        "description": "Shellfish contextual information associated with molecular data. The checklist has been developed in collaboration with EMBRIC Project partners.",
+        "description": "Minimum information on Shellfish samples. A checklist for reporting Shellfish contextual information associated with molecular data, covering sampling context, alongside environmental conditions. The checklist has been developed in collaboration with EMBRIC Project partners.",
         "name": "ENA Shellfish Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -233,7 +233,7 @@
     },
     {
         "accession": "ERC000040",
-        "description": "Minimum information required for reporting samples associated with the UniEuk EukBank initiative. This checklist aims to capture contextual metadata associated with V4 18S SSU rRNA molecular data.",
+        "description": "Minimum information required for reporting samples associated with the UniEuk EukBank initiative. This checklist aims to capture contextual metadata associated with V4 18S SSU rRNA molecular data. It covers environmental conditions, alongside sampling context.",
         "name": "ENA UniEuk_EukBank Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -241,7 +241,7 @@
     },
     {
         "accession": "ERC000041",
-        "description": "Minimum information to standardise metadata related to samples used in GMI PT (Global Microbial Identifier Proficiency Test). A checklist for reporting metadata of GMI PT samples associated with molecular data. This minimum metadata standard was developed by the COMPARE platform and can be used for submission of sample metadata derived from Campylobacter coli, Campylobacter jejuni, Listeria monocytogenes, Klebsiella pneumoniae, Salmonella enterica, Escherichia coli and Staphylococcus aureus.",
+        "description": "Minimum information required for samples used in GMI PT (Global Microbial Identifier Proficiency Test). A checklist for reporting metadata of GMI PT samples associated with molecular data, covering environmental conditions, alongside sampling context. This minimum metadata standard was developed by the COMPARE platform and can be used for submission of sample metadata derived from Campylobacter coli, Campylobacter jejuni, Listeria monocytogenes, Klebsiella pneumoniae, Salmonella enterica, Escherichia coli and Staphylococcus aureus.",
         "name": "ENA Global Microbial Identifier Proficiency Test (GMI PT) checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -249,7 +249,7 @@
     },
     {
         "accession": "ERC000043",
-        "description": "Marine microalgae contextual information. The checklist has been developed in collaboration with EMBRIC Project partners and is suitable for reporting metadata related to environmental samples and those in culture collections.",
+        "description": "Minimum information about marine microalgae samples. A checklist for reporting marine microalgae contextual information, covering cultivation and growth conditions, alongside environmental conditions. The checklist has been developed in collaboration with EMBRIC Project partners and is suitable for reporting metadata related to environmental samples and those in culture collections.",
         "name": "ENA Marine Microalgae Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -257,7 +257,7 @@
     },
     {
         "accession": "ERC000044",
-        "description": "A checklist for reporting metadata of human-associated pathogen samples for the COMPARE-ECDC-EFSA reporting system.",
+        "description": "Minimum information about human-associated pathogen samples. A checklist for reporting metadata of human-associated pathogen samples for the COMPARE-ECDC-EFSA reporting system. It covers host biology and health, alongside experimental design and treatment.",
         "name": "COMPARE-ECDC-EFSA pilot human-associated reporting standard",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -265,7 +265,7 @@
     },
     {
         "accession": "ERC000045",
-        "description": "A checklist for reporting metadata of food-borne pathogen samples for the COMPARE-ECDC-EFSA reporting system.",
+        "description": "Minimum information about food-borne pathogen samples. A checklist for reporting metadata of food-borne pathogen samples for the COMPARE-ECDC-EFSA reporting system, covering sampling context.",
         "name": "COMPARE-ECDC-EFSA pilot food-associated reporting standard",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -273,7 +273,7 @@
     },
     {
         "accession": "ERC000046",
-        "description": "Minimal Information required for reporting samples associated with molecular data into the Pan Prostate Cancer Project (http://panprostate.org/).",
+        "description": "Minimum Information required for reporting samples associated with molecular data into the Pan Prostate Cancer Project (http://panprostate.org/).",
         "name": "Pan Prostate sample checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -281,7 +281,7 @@
     },
     {
         "accession": "ERC000047",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC Minimum Information about a metagenome-assembled genomes (MIMAG) checklist. It covers genome reconstruction and quality, alongside sequencing and laboratory methods. ",
         "name": "GSC MIMAGS",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -289,7 +289,7 @@
     },
     {
         "accession": "ERC000048",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC Minimum Information about a single amplified genomes (MISAG) checklist. It covers genome reconstruction and quality, alongside single-cell isolation and amplification.",
         "name": "GSC MISAGS",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -297,7 +297,7 @@
     },
     {
         "accession": "ERC000049",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC Minimum Information about an Uncultivated Virus Genome (MIUVIGS) checklist. It describes genome reconstruction and quality alongside cell isolation and amplification while recording specimen provenance and identification.",
         "name": "GSC MIUVIGS",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -313,7 +313,7 @@
     },
     {
         "accession": "ERC000051",
-        "description": "Minimum information required for reporting samples associated with patient-derived xenograft (PDX) models or patient samples",
+        "description": "Minimum information required for reporting samples associated with patient-derived xenograft (PDX) models or patient samples. It covers host biology and health, alongside sampling context.",
         "name": "PDX Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -321,7 +321,7 @@
     },
     {
         "accession": "ERC000052",
-        "description": "Minimum information required for reporting HoloFood samples. HoloFood is a 'hologenomic' approach that will improve the efficiency of food production systems by understanding the biomolecular and physiological processes affected by incorporating feed additives and novel sustainable feeds in farmed animals (https://www.holofood.eu/).",
+        "description": "Minimum information required for reporting HoloFood samples. HoloFood is a 'hologenomic' approach that will improve the efficiency of food production systems by understanding the biomolecular and physiological processes affected by incorporating feed additives and novel sustainable feeds in farmed animals (https://www.holofood.eu/). It covers host biology and health, alongside sample handling and preservation.",
         "name": "HoloFood Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -329,7 +329,7 @@
     },
     {
         "accession": "ERC000053",
-        "description": "Minimum information required for reporting samples associated with the Tree of Life Programme (https://www.sanger.ac.uk/programme/tree-of-life/).",
+        "description": "Minimum information required for reporting samples associated with the Tree of Life Programme (https://www.sanger.ac.uk/programme/tree-of-life/). It covers sampling context, alongside specimen provenance and identification.",
         "name": "Tree of Life Checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -337,7 +337,7 @@
     },
     {
         "accession": "ERC000055",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS agriculture checklist is appropriate when sequencing samples are obtained in an agricultural environment. Suitable to capture metadata appropriate to enhance crop productivity and agroecosystem health with the aim to facilitate research of agricultural microbiomes and their relationships to plant productivity and sustainable crop production from diverse crop management contexts. It describes soil and land context and the surrounding environment placing samples in the context of host biology and health.",
         "name": "GSC MIxS agriculture",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -345,7 +345,7 @@
     },
     {
         "accession": "ERC000056",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms. This package is a combination of the four food extensions (MIxS-food-animal and animal feed, MIxS-food-farm environment, MIxS-food-food production facility, MIxS-food-human foods).",
+        "description": "GSC MIxS food and production checklist combines four extensions (MIxS-food-animal and animal feed, MIxS-food-farm environment, MIxS-food-food production facility, MIxS-food-human foods). It covers measurements and observations obtained from the environment where the sample was obtained.",
         "name": "GSC MIxS Food and Production",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -361,7 +361,7 @@
     },
     {
         "accession": "ERC000058",
-        "description": "Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.",
+        "description": "GSC MIxS Hydrocarbon checklist is combination of two MIxS packages (HydrocarbonResourcesCores and HydrocarbonResourcesFluidsSwabs). It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected, pertaining to hydrocarbon resources. It characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. ",
         "name": "GSC MIxS Hydrocarbon",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -369,7 +369,7 @@
     },
     {
         "accession": "ERC000059",
-        "description": "This is the ancient DNA checklist compiled at ENA. It is based on the various Genomic Standards Consortium(GSC) packages for reporting of measurements and observations obtained from the environment where the sample was obtained, with many additional fields from the proposed MinAS, and a few more.",
+        "description": "Minimum information about ancient DNA samples. A checklist for reporting ancient DNA samples contextual information, covering experimental design and treatment, alongside environmental conditions and sample age. This was developed with the ancient DNA community and is based on the various Genomic Standards Consortium(GSC) relevant packages, with additional fields from the proposed MinAS.",
         "name": "ena_ancient_dna",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -377,7 +377,7 @@
     },
     {
         "accession": "ERC000060",
-        "description": "This is general checklist for barcode marker sequence data. It is used for automatic sequence and metadata feeds from BOLD for example.",
+        "description": "Minimum information about samples used for generating marker sequence data. It covers specimen provenance and identification, alongside sampling context. It is based on the GSC Minimal Information about a Marker Sequence: specimen checklist  and the Barcode Core Data Model used by the Barcode of Life Data System (BOLD).",
         "name": "ena_marker_sequence_checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -385,7 +385,7 @@
     },
     {
         "accession": "ERC000061",
-        "description": "A comprehensive checklist for storing information about DNA taken from laboratory animals",
+        "description": "Minimum information about samples from laboratory animals. A comprehensive checklist for reporting contextual metadata from samples from laboratory animals, including host biology and health and environmental conditions. This was developed in consultation with MAGnify and the MRC Harwell Mouse laboratory.",
         "name": "laboratory_animal",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -393,7 +393,7 @@
     },
     {
         "accession": "ERC000062",
-        "description": "The ENA version of the sample relevant aspects of the PHA4GE wastewater genomic surveillance checklist. Using the MIxS terms where appropriate, else using PHA4GE terms(MIxS style) and PHA4GE descriptions",
+        "description": "Minimum information about wastewater samples used for genomic surveillance. A checklist for reporting contextual metadata from wastewater samples for genomic surveillance,  covering environmental conditions, alongside sampling context. This contains the sample relevant terms of the PHA4GE wastewater genomic surveillance checklist and uses the MIxS terms where appropriate. This was developed in collaboration with PHA4GE. ",
         "name": "enapha4ge_wastewater_genomic_surveillance",
         "dataType": "CHECKLIST",
         "status": 4,

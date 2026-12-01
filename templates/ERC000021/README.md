@@ -1,6 +1,6 @@
 # ERC000021: GSC MIxS sediment
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS sediment package extension checlist collection of terms appropriate when collecting samples and sequencing samples obtained from the sedimentary area of aquatic environments. It covers environmental conditions, alongside sampling context.
 
 ## Study
 

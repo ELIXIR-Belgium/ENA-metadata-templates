@@ -1,6 +1,6 @@
 # ERC000030: ENA Tara Oceans
 
-Minimum information about a Tara Oceans sample. A checklist for reporting metadata of oceanic plankton samples associated with genomics data from the Tara Oceans Expedition.
+Minimum information about a Tara Oceans sample. A checklist for reporting metadata of oceanic plankton samples associated with genomics data from the Tara Oceans Expedition. It covers environmental conditions, alongside sampling context.
 
 ## Study
 

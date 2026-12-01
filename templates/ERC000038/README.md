@@ -1,6 +1,6 @@
 # ERC000038: ENA Shellfish Checklist
 
-Shellfish contextual information associated with molecular data. The checklist has been developed in collaboration with EMBRIC Project partners.
+Minimum information on Shellfish samples. A checklist for reporting Shellfish contextual information associated with molecular data, covering sampling context, alongside environmental conditions. The checklist has been developed in collaboration with EMBRIC Project partners.
 
 ## Study
 

@@ -1,6 +1,6 @@
 # ERC000058: GSC MIxS Hydrocarbon
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS Hydrocarbon checklist is combination of two MIxS packages (HydrocarbonResourcesCores and HydrocarbonResourcesFluidsSwabs). It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected, pertaining to hydrocarbon resources. It characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. 
 
 ## Study
 

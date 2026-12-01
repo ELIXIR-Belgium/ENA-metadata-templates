@@ -1,6 +1,6 @@
 # ERC000020: GSC MIxS plant associated
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS plant associated checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a plant, to examine its plant-associated microbiome. It covers cultivation and growth conditions, alongside host biology and health.
 
 ## Study
 

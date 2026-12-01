@@ -1,6 +1,6 @@
 # ERC000048: GSC MISAGS
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC Minimum Information about a single amplified genomes (MISAG) checklist. It covers genome reconstruction and quality, alongside single-cell isolation and amplification.
 
 ## Study
 

@@ -1,6 +1,6 @@
 # ERC000043: ENA Marine Microalgae Checklist
 
-Marine microalgae contextual information. The checklist has been developed in collaboration with EMBRIC Project partners and is suitable for reporting metadata related to environmental samples and those in culture collections.
+Minimum information about marine microalgae samples. A checklist for reporting marine microalgae contextual information, covering cultivation and growth conditions, alongside environmental conditions. The checklist has been developed in collaboration with EMBRIC Project partners and is suitable for reporting metadata related to environmental samples and those in culture collections.
 
 ## Study
 

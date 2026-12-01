@@ -1,6 +1,6 @@
 # ERC000053: Tree of Life Checklist
 
-Minimum information required for reporting samples associated with the Tree of Life Programme (https://www.sanger.ac.uk/programme/tree-of-life/).
+Minimum information required for reporting samples associated with the Tree of Life Programme (https://www.sanger.ac.uk/programme/tree-of-life/). It covers sampling context, alongside specimen provenance and identification.
 
 ## Study
 

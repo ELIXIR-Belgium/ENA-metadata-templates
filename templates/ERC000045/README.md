@@ -1,6 +1,6 @@
 # ERC000045: COMPARE-ECDC-EFSA pilot food-associated reporting standard
 
-A checklist for reporting metadata of food-borne pathogen samples for the COMPARE-ECDC-EFSA reporting system.
+Minimum information about food-borne pathogen samples. A checklist for reporting metadata of food-borne pathogen samples for the COMPARE-ECDC-EFSA reporting system, covering sampling context.
 
 ## Study
 

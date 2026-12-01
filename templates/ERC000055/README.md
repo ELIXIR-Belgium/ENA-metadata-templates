@@ -1,6 +1,6 @@
 # ERC000055: GSC MIxS agriculture
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS agriculture checklist is appropriate when sequencing samples are obtained in an agricultural environment. Suitable to capture metadata appropriate to enhance crop productivity and agroecosystem health with the aim to facilitate research of agricultural microbiomes and their relationships to plant productivity and sustainable crop production from diverse crop management contexts. It describes soil and land context and the surrounding environment placing samples in the context of host biology and health.
 
 ## Study
 

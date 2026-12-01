@@ -1,6 +1,6 @@
 # ERC000044: COMPARE-ECDC-EFSA pilot human-associated reporting standard
 
-A checklist for reporting metadata of human-associated pathogen samples for the COMPARE-ECDC-EFSA reporting system.
+Minimum information about human-associated pathogen samples. A checklist for reporting metadata of human-associated pathogen samples for the COMPARE-ECDC-EFSA reporting system. It covers host biology and health, alongside experimental design and treatment.
 
 ## Study
 
