@@ -1,6 +1,6 @@
 # ERC000062: ENA-PHA4GE wastewater genomic surveillance
 
-The ENA version of the sample relevant aspects of the PHA4GE wastewater genomic surveillance checklist. Using the MIxS terms where appropriate, else using PHA4GE terms(MIxS style) and PHA4GE descriptions
+Minimum information about wastewater samples used for genomic surveillance. A checklist for reporting contextual metadata from wastewater samples for genomic surveillance,  covering environmental conditions, alongside sampling context. This contains the sample relevant terms of the PHA4GE wastewater genomic surveillance checklist and uses the MIxS terms where appropriate. This was developed in collaboration with PHA4GE. 
 
 ## Study
 

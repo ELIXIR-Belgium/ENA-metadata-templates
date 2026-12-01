@@ -1,6 +1,6 @@
 # ERC000046: Pan Prostate sample checklist
 
-Minimal Information required for reporting samples associated with molecular data into the Pan Prostate Cancer Project (http://panprostate.org/).
+Minimum Information required for reporting samples associated with molecular data into the Pan Prostate Cancer Project (http://panprostate.org/).
 
 ## Study
 

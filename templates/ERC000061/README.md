@@ -1,6 +1,6 @@
 # ERC000061: Laboratory Animal
 
-A comprehensive checklist for storing information about DNA taken from laboratory animals
+Minimum information about samples from laboratory animals. A comprehensive checklist for reporting contextual metadata from samples from laboratory animals, including host biology and health and environmental conditions. This was developed in consultation with MAGnify and the MRC Harwell Mouse laboratory.
 
 ## Study
 

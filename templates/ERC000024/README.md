@@ -1,6 +1,6 @@
 # ERC000024: GSC MIxS water
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS water checklist is a collection of terms appropriate when collecting samples and sequencing water samples obtained from any aquatic environment. It covers environmental conditions, alongside sampling context.
 
 ## Study
 

@@ -1,6 +1,6 @@
 # ERC000059: ENA Ancient DNA
 
-This is the ancient DNA checklist compiled at ENA. It is based on the various Genomic Standards Consortium(GSC) packages for reporting of measurements and observations obtained from the environment where the sample was obtained, with many additional fields from the proposed MinAS, and a few more.
+Minimum information about ancient DNA samples. A checklist for reporting ancient DNA samples contextual information, covering experimental design and treatment, alongside environmental conditions and sample age. This was developed with the ancient DNA community and is based on the various Genomic Standards Consortium(GSC) relevant packages, with additional fields from the proposed MinAS.
 
 ## Study
 

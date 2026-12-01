@@ -1,6 +1,6 @@
 # ERC000040: ENA UniEuk_EukBank Checklist
 
-Minimum information required for reporting samples associated with the UniEuk EukBank initiative. This checklist aims to capture contextual metadata associated with V4 18S SSU rRNA molecular data.
+Minimum information required for reporting samples associated with the UniEuk EukBank initiative. This checklist aims to capture contextual metadata associated with V4 18S SSU rRNA molecular data. It covers environmental conditions, alongside sampling context.
 
 ## Study
 

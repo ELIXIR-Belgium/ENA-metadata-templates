@@ -1,6 +1,6 @@
 # ERC000037: ENA Plant Sample Checklist
 
-ENA implementation of plant specimen contextual information associated with molecular data. The checklist has been developed in collaboration with the NCBI-GenBank and iPlant data resources under the umbrella of the Genomic Standards Consortium.
+Minimum information about plant specimens. A checklist for reporting plant specimen contextual information associated with molecular data, including plant biology and health, environmental and growth conditions. The checklist has been developed in collaboration with the NCBI-GenBank and iPlant data resources using Genomic Standards Consortium MIxS terms where relevant.
 
 ## Study
 

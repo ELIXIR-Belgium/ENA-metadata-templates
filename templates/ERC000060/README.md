@@ -1,6 +1,6 @@
 # ERC000060: ENA marker sequence checklist
 
-This is general checklist for barcode marker sequence data. It is used for automatic sequence and metadata feeds from BOLD for example.
+Minimum information about samples used for generating marker sequence data. It covers specimen provenance and identification, alongside sampling context. It is based on the GSC Minimal Information about a Marker Sequence: specimen checklist  and the Barcode Core Data Model used by the Barcode of Life Data System (BOLD).
 
 ## Study
 

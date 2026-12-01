@@ -1,6 +1,6 @@
 # ERC000013: GSC MIxS host associated
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS host associated checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from a non-human host, to examine the host-associated microbiome or genome. It covers host biology and health, alongside environmental conditions.
 
 ## Study
 

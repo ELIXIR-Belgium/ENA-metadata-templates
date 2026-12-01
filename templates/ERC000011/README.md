@@ -1,6 +1,6 @@
 # ERC000011: ENA default sample checklist
 
-Minimum information required for the sample
+Minimum required metadata information for ENA samples. It is recommended wherever possible to use a domain specific checklist, rather than this one.
 
 ## Study
 

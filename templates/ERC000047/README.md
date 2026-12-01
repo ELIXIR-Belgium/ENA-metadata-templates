@@ -1,6 +1,6 @@
 # ERC000047: GSC MIMAGS
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC Minimum Information about a metagenome-assembled genomes (MIMAG) checklist. It covers genome reconstruction and quality, alongside sequencing and laboratory methods. 
 
 ## Study
 

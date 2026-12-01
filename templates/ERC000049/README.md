@@ -1,6 +1,6 @@
 # ERC000049: GSC MIUVIGS
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC Minimum Information about an Uncultivated Virus Genome (MIUVIGS) checklist. It describes genome reconstruction and quality alongside cell isolation and amplification while recording specimen provenance and identification.
 
 ## Study
 

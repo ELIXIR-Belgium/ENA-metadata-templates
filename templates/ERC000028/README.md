@@ -1,6 +1,6 @@
 # ERC000028: ENA prokaryotic pathogen minimal sample checklist
 
-Minimum information required for a prokaryotic pathogen sample
+Minimum information required for a prokaryotic pathogen sample. It covers specimen provenance and identification, alongside host biology and health.
 
 ## Study
 

@@ -1,6 +1,6 @@
 # ERC000022: GSC MIxS soil
 
-Genomic Standards Consortium package extension for reporting of measurements and observations obtained from the environment where the sample was obtained. By choosing the environmental package, a selection of fields can be made from a relevant subsets of the GSC terms.
+GSC MIxS soil checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from the uppermost layer of Earth's crust, contributed by the Terragenome Consortium. It covers soil and land context, alongside environmental conditions.
 
 ## Study
 
