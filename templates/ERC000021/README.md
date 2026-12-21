@@ -1,6 +1,6 @@
 # ERC000021: GSC MIxS sediment
 
-GSC MIxS sediment package extension checlist collection of terms appropriate when collecting samples and sequencing samples obtained from the sedimentary area of aquatic environments. It covers environmental conditions, alongside sampling context.
+GSC MIxS sediment package extension checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from the sedimentary area of aquatic environments. It covers environmental conditions, alongside sampling context.
 
 ## Study
 

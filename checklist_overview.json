@@ -25,7 +25,7 @@
     },
     {
         "accession": "ERC000014",
-        "description": "GSC MIxS human associated checklist is a collection of terms appropriate when collecting samples and sequencing samples, obtained from a person to examine their human-associated microbiome or genome, that does not have a specific extension (e.g., skin, gut, vaginal). It covers host biology and health, alongside sampling context.",
+        "description": "GSC MIxS human associated checklist is a collection of terms appropriate when collecting samples and sequencing samples, obtained from a person to examine their human-associated microbiome or genome. It is used  for human associated samples that do not have a specific checklist (e.g., skin, gut, vaginal). It covers host biology and health, alongside sampling context.",
         "name": "GSC MIxS human associated",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -65,7 +65,7 @@
     },
     {
         "accession": "ERC000019",
-        "description": "GSC MIxS microbial mat biolfilm checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from biofilm environments including microbial mats. It covers environmental conditions, alongside sequencing and laboratory methods.",
+        "description": "GSC MIxS microbial mat/biofilm checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from biofilm environments including microbial mats. It covers environmental conditions, alongside sequencing and laboratory methods.",
         "name": "GSC MIxS microbial mat biolfilm",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -81,7 +81,7 @@
     },
     {
         "accession": "ERC000021",
-        "description": "GSC MIxS sediment package extension checlist collection of terms appropriate when collecting samples and sequencing samples obtained from the sedimentary area of aquatic environments. It covers environmental conditions, alongside sampling context.",
+        "description": "GSC MIxS sediment package extension checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from the sedimentary area of aquatic environments. It covers environmental conditions, alongside sampling context.",
         "name": "GSC MIxS sediment",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -113,7 +113,7 @@
     },
     {
         "accession": "ERC000025",
-        "description": "GSC MIxS miscellaneous natural or artificial envid collection of generic terms appropriate when collecting and sequencing samples obtained from environments, where there is no specific extension already available. It covers environmental conditions, alongside sequencing and laboratory methods.",
+        "description": "GSC MIxS miscellaneous natural or artificial environmental collection of generic terms appropriate when collecting and sequencing samples obtained from environments, where there is no specific extension already available. It covers environmental conditions, alongside sequencing and laboratory methods.",
         "name": "GSC MIxS miscellaneous natural or artificial environment",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -161,7 +161,7 @@
     },
     {
         "accession": "ERC000031",
-        "description": "GSC MIxS built environment checlist characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected. It captures experimental context and treatment, supporting comparisons between biological conditions and study groups. This contextual information supports interpretation and comparison of the associated biological samples and molecular data.",
+        "description": "GSC MIxS built environment checklist characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected. It captures experimental context and treatment, supporting comparisons between biological conditions and study groups. This contextual information supports interpretation and comparison of the associated biological samples and molecular data.",
         "name": "GSC MIxS built environment",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -169,7 +169,7 @@
     },
     {
         "accession": "ERC000032",
-        "description": "Minimum information about an Influenza virus sample. A checklist for reporting metadata of Influenza virus samples associated with genomic data. This minimum metadata standard supports submission of avian, human and mammalian surveillance data as well as serology and viruse isolate information (where available). The ENA Influenza sample checklist is based on standards in use at the Influenza Research Database.",
+        "description": "Minimum information about an Influenza virus sample. A checklist for reporting metadata of Influenza virus samples associated with genomic data. This minimum metadata standard supports submission of avian, human and mammalian surveillance data as well as serology and virus isolate information (where available). The ENA Influenza sample checklist is based on standards in use at the Influenza Research Database.",
         "name": "ENA Influenza virus reporting standard checklist",
         "dataType": "CHECKLIST",
         "status": 4,
@@ -361,7 +361,7 @@
     },
     {
         "accession": "ERC000058",
-        "description": "GSC MIxS Hydrocarbon checklist is combination of two MIxS packages (HydrocarbonResourcesCores and HydrocarbonResourcesFluidsSwabs). It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected, pertaining to hydrocarbon resources. It characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. ",
+        "description": "GSC MIxS Hydrocarbon checklist is a combination of two MIxS packages (HydrocarbonResourcesCores and HydrocarbonResourcesFluidsSwabs). It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected, pertaining to hydrocarbon resources. It characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. ",
         "name": "GSC MIxS Hydrocarbon",
         "dataType": "CHECKLIST",
         "status": 4,

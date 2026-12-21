@@ -1,6 +1,6 @@
 # ERC000031: GSC MIxS built environment
 
-GSC MIxS built environment checlist characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected. It captures experimental context and treatment, supporting comparisons between biological conditions and study groups. This contextual information supports interpretation and comparison of the associated biological samples and molecular data.
+GSC MIxS built environment checklist characterises the surrounding environment, helping relate biological observations to the conditions at the sampling site. It documents sampling context, allowing observations to be interpreted in relation to where and how material was collected. It captures experimental context and treatment, supporting comparisons between biological conditions and study groups. This contextual information supports interpretation and comparison of the associated biological samples and molecular data.
 
 ## Study
 

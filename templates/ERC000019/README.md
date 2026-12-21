@@ -1,6 +1,6 @@
-# ERC000019: GSC MIxS microbial mat biolfilm
+# ERC000019: GSC MIxS microbial mat/biofilm
 
-GSC MIxS microbial mat biolfilm checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from biofilm environments including microbial mats. It covers environmental conditions, alongside sequencing and laboratory methods.
+GSC MIxS microbial mat/biofilm checklist is a collection of terms appropriate when collecting samples and sequencing samples obtained from biofilm environments including microbial mats. It covers environmental conditions, alongside sequencing and laboratory methods.
 
 ## Study
 
