@@ -1,6 +1,6 @@
 # ERC000014: GSC MIxS human associated
 
-GSC MIxS human associated checklist is a collection of terms appropriate when collecting samples and sequencing samples, obtained from a person to examine their human-associated microbiome or genome, that does not have a specific extension (e.g., skin, gut, vaginal). It covers host biology and health, alongside sampling context.
+GSC MIxS human associated checklist is a collection of terms appropriate when collecting samples and sequencing samples, obtained from a person to examine their human-associated microbiome or genome. It is used  for human associated samples that do not have a specific checklist (e.g., skin, gut, vaginal). It covers host biology and health, alongside sampling context.
 
 ## Study
 

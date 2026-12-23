@@ -1,6 +1,6 @@
-# ERC000025: https://www.ebi.ac.uk/biosamples/checklist-editor/#/checklists/ERC000025%3A1.8/showGSC MIxS miscellaneous natural or artificial environment
+# ERC000025: GSC MIxS miscellaneous natural or artificial environment
 
-GSC MIxS miscellaneous natural or artificial envid collection of generic terms appropriate when collecting and sequencing samples obtained from environments, where there is no specific extension already available. It covers environmental conditions, alongside sequencing and laboratory methods.
+GSC MIxS miscellaneous natural or artificial environmental collection of generic terms appropriate when collecting and sequencing samples obtained from environments, where there is no specific extension already available. It covers environmental conditions, alongside sequencing and laboratory methods.
 
 ## Study
 
